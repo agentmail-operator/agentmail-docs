@@ -20,7 +20,11 @@ groups:
           location: local-file-system
           path: ../../generated/python
         config:
-          client_class_name: AgentMail
+          client:
+            class_name: AgentMail
+            filename: base_client.py
+            exported_class_name: AgentMail
+            exported_filename: client.py
           pyproject_python_version: "^3.10"
           extra_dependencies:
             anyio: ">=4.14.2"
@@ -124,7 +128,11 @@ groups:
           repository: agentmail-to/agentmail-python
           license: MIT
         config:
-          client_class_name: AgentMail
+          client:
+            class_name: AgentMail
+            filename: base_client.py
+            exported_class_name: AgentMail
+            exported_filename: client.py
           pyproject_python_version: "^3.10"
           extra_dependencies:
             anyio: ">=4.14.2"
